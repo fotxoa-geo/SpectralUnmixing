@@ -107,8 +107,7 @@ function parse_commandline()
         help = "Set the maximum number of endmembers to use. Defaults to 3. Can be a list of integers for mesma."
 
         "--write_complete_fractions"
-        arg_type = :store_true
-        default = 1
+        action = :store_true
         help = "Flag to indicate if per-endmember fractions should be written out. Argument must be convertible to Bool"
 
         "--optimizer"
